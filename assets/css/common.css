@@ -1,0 +1,126 @@
+.blind {
+    position: absolute;
+    overflow: hidden;
+    width: 1px;
+    height: 1px;
+    clip: rect(0, 0, 0, 0);
+    margin: -1px;
+}
+
+.inner {
+    position: relative;
+    width: 1152px;
+    margin: 0 auto;
+}
+
+.inner01 {
+    display: flex;
+    justify-content: space-between;
+}
+
+.inner02 {
+    display: flex;
+    justify-content: space-between;
+    gap: 36px;
+    padding: 50px 0;
+    border-bottom: 2px solid #222222;
+}
+
+.inner03 {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding-bottom: 50px;
+}
+
+.headline {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+:focus-visible {
+    outline: 3px dotted red;
+}
+
+.active {
+    z-index: 10;
+    display: flex;
+}
+
+/* btn-gotop  상단으로 가기버튼*/
+
+.btn-gotop {
+    position: fixed;
+    left: 50%;
+    margin-left: 600px;
+    bottom: -100px;
+    width: 34px;
+    height: 34px;
+    transition: 1s;
+    z-index: 1000;
+    opacity: 0;
+}
+
+.btn-gotop.active {
+    bottom: 90px;
+    opacity: 1;
+}
+
+
+/* Sprite_img_01 */
+
+.sc-visual .prev,
+.sc-visual .autoplay,
+.sc-visual .next,
+.sc-new .link-all,
+.sc-slide .swiper-control .prev,
+.sc-slide .swiper-control .autoplay,
+.sc-slide .swiper-control .next {
+    content: '';
+    position: relative;
+    display: block;
+    background: url(../images/sprite/sprite_img_01.png);
+    background-repeat: no-repeat;
+}
+
+/* Sprite_img_02 */
+
+#header .link-util.inform::after {
+    content: '';
+    position: relative;
+    display: block;
+    background: url(../images/sprite/sprite_img_02.png);
+    background-repeat: no-repeat;
+}
+
+
+/* Sprite_img_04 */
+
+.sc-sns .sns-list a {
+    content: '';
+    position: relative;
+    display: block;
+    background: url(../images/sprite/sprite_img_04.png);
+    background-repeat: no-repeat;
+}
+
+
+/* Sprite_img_05 */
+#footer .link-nav.channel::after {
+    content: '';
+    position: relative;
+    display: block;
+    background-image: url(../images/sprite/sprite_img_05.png);
+    background-repeat: no-repeat;
+}
+
+
+/* Sprite_img_06 */
+.sc-service .service-icon::before {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 60px;
+    background-image: url(../images/sprite/sprite_img_06.png);
+    background-repeat: no-repeat;
+}

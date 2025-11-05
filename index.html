@@ -1,0 +1,1082 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>서울시청</title>
+
+    <!-- favicon -->
+    <link rel="shortcut icon" href="./assets/images/favicon/favicon.ico" type="image/x-icon">
+
+    <!-- css -->
+    <link rel="stylesheet" href="./assets/css/layout.css">
+    <link rel="stylesheet" href="./assets/css/main.css">
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+
+    <!-- Swiper -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- js -->
+    <script src="./assets/js/main.js" defer></script>
+
+
+</head>
+
+<body>
+    <div id="wrap">
+
+        <!-- topBanner -->
+        <div id="topBanner">
+            <a href="" class="link-banner">
+                <img src="./assets/images/header/top_banner_01.jpg" alt="글로벌 MZ가 사랑한 서울, 랜선으로 만나 보세요">
+            </a>
+            <div class="inner">
+                <div class="close-box">
+                    <input type="checkbox" id="notToday">
+                    <label for="notToday">오늘 하루 보지 않기</label>
+                    <button class="btn-close">
+                        <span class="blind">닫기버튼</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+
+        <header id="header">
+            <!-- top-guide -->
+            <div class="top-guide">
+                <div class="inner">
+                    <div class="guide-area">
+                        <img src="./assets/images/header/icon_flag.svg" alt="대한민국 국기">
+                        <p class="desc">이 누리집은 대한민국 공식 전자정부 누리집입니다.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="inner">
+                <div class="group-top">
+                    <div class="logo-area">
+                        <h1>
+                            <a href="" class="link-logo">
+                                <span class="blind">서울특별시 로고</span>
+                            </a>
+                        </h1>
+                    </div>
+                    <nav class="menu-area">
+                        <ul class="menu-list">
+                            <li class="menu-item">
+                                <a href="" class="link-menu">서울소식</a>
+                            </li>
+                            <li class="menu-item">
+                                <a href="" class="link-menu">시민참여</a>
+                            </li>
+                            <li class="menu-item">
+                                <a href="" class="link-menu">분야별정보</a>
+                            </li>
+                            <li class="menu-item">
+                                <a href="" class="link-menu">서울소개</a>
+                            </li>
+                            <li class="menu-item">
+                                <a href="" class="link-menu">부서안내</a>
+                            </li>
+                            <li class="menu-item">
+                                <a href="" class="link-menu">정보공개</a>
+                            </li>
+                            <li class="menu-item">
+                                <a href="" class="link-menu">응답소</a>
+                            </li>
+                        </ul>
+                    </nav>
+
+                    <div class="util-area">
+                        <ul class="util-list">
+                            <li class="util-item">
+                                <a href="" class="link-util">로그인</a>
+                            </li>
+                            <li class="util-item">
+                                <a href="" class="link-util">나의서울</a>
+                            </li>
+                            <li class="util-item">
+                                <a href="" class="link-util inform">
+                                    전자우편
+                                    <span class="blind">알림문구</span>
+                                </a>
+
+                                <!-- hover시에 뜨는 알림창 -->
+                                <div class="inform-wrap">
+                                    <p class="desc">서울시 전자우편 서비스(@citizen.seoul.kr)가 <br>
+                                        <em>2025. 12. 31.(수) 18:00에 종료</em>됩니다.
+                                    </p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+                <div class="group-search">
+
+                    <div class="img-area">
+                        <a href="" class="link-img">
+                            <img src="./assets/images/header/logo_img_02.png" alt="동행·매력 특별시 서울">
+                        </a>
+                    </div>
+
+                    <div class="search-area">
+                        <form action="" class="form-search">
+                            <fieldset class="search-inner">
+                                <legend class="blind">검색창</legend>
+                                <input type="text" class="input-text" placeholder="검색어를 입력해 주세요">
+                                <button class="btn-keyboard">
+                                    <img src="./assets/images/header/btn-keyboard.png" alt="가상키보드">
+                                </button>
+                                <button class="btn-search">
+                                    <img src="./assets/images/header/btn-search.png" alt="검색하기">
+                                </button>
+                            </fieldset>
+                        </form>
+                    </div>
+                    <div class="weather-area">
+                        <div class="img-wrap">
+                            <img src="./assets/images/header/weather_cloudy.png" alt="날씨 구름많음">
+                        </div>
+                        <div class="weather-wrap">
+                            <div class="weather-box">
+                                <strong class="temp">27.1℃</strong>
+                                <span class="curr">흐림</span>
+                            </div>
+                            <div class="dust-box">
+                                <span class="dust-label">미세먼지</span>
+                                <strong class="good">(좋음)</strong>
+                                <span class="dust-label">초미세먼지</span>
+                                <strong class="good">(좋음)</strong>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="logo-area">
+                        <a href="" class="link-img">
+                            <img src="./assets/images/header/logo_img_03.png" alt="서울 신규 브랜드 소개 페이지로 이동">
+                        </a>
+                    </div>
+                    <div class="lang-area">
+                        <select id="selectLang" aria-label="언어 선택">
+                            <option class="lang" value="https://english.seoul.go.kr/?SSid=101_01">ENGLISH</option>
+                            <option class="lang" value="http://japanese.seoul.go.kr/?SSid=101_02">日本語</option>
+                            <option class="lang" value="http://chinese.seoul.go.kr/?SSid=101_03">简体中文</option>
+                            <option class="lang" value="https://tchinese.seoul.go.kr/?SSid=101_04">繁体中文</option>
+                            <option class="lang" value="http://world.seoul.go.kr/?SSid=101_05">WorldWide</option>
+                        </select>
+                        <a href="#" class="btn-select" aria-label="바로가기 버튼" role="button">GO</a>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <main id="main">
+            <div class="inner">
+                <div class="inner01">
+                    <section class="sc-visual">
+                        <h2 class="blind">뉴스및 참여</h2>
+                        <!-- newsSlide -->
+                        <div class="slide news active">
+                            <h3><a href="" class="link-news">주요뉴스</a></h3>
+                            <div class="swiper news-swiper">
+                                <div class="swiper-wrapper">
+                                    <!-- 슬라이드01 -->
+                                    <div class="swiper-slide">
+                                        <a href="" class="link-slide">
+                                            <img src="./assets/images/main/sc-visual/news_01.jpg" alt="">
+                                            <p class="desc">한강 밤하늘에 '케데헌' 뜬다…드론라이트쇼 7일 시작</p>
+                                        </a>
+                                    </div>
+                                    <!-- 슬라이드02 -->
+                                    <div class="swiper-slide">
+                                        <a href="" class="link-slide">
+                                            <img src="./assets/images/main/sc-visual/news_02.jpg" alt="">
+                                            <p class="desc">한강버스로 일상에 쉼표를 찍다</p>
+                                        </a>
+                                    </div>
+                                    <!-- 슬라이드03 -->
+                                    <div class="swiper-slide">
+                                        <a href="" class="link-slide">
+                                            <img src="./assets/images/main/sc-visual/news_03.jpg" alt="">
+                                            <p class="desc">노들섬서 세계불꽃축제를! 특별관람석 '다둥이가족' 모집</p>
+                                        </a>
+                                    </div>
+                                    <!-- 슬라이드04 -->
+                                    <div class="swiper-slide">
+                                        <a href="" class="links-slide">
+                                            <img src="./assets/images/main/sc-visual/news_04.jpg" alt="">
+                                            <p class="desc">기후동행카드로 한강버스 무제한 탄다! 맞춤형 할인 확대</p>
+                                        </a>
+                                    </div>
+                                    <!-- 슬라이드05 -->
+                                    <div class="swiper-slide">
+                                        <a href="" class="link-slide">
+                                            <img src="./assets/images/main/sc-visual/news_05.jpg" alt="">
+                                            <p class="desc">윤동주 시집 릴레이 낭독할 시민 3,180명 모집…기네스북 도전!</p>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="swiper-control">
+                                    <span class="fraction"></span>
+                                    <button class="prev"></button>
+                                    <button class="autoplay play"></button>
+                                    <button class="next"></button>
+                                    <button class="btn-all">전체보기</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- citizenSlide -->
+                        <div class="slide citizen">
+                            <h3><a href="#" class="link-citizen">시민참여</a></h3>
+                            <div class="swiper citizen-swiper">
+                                <div class="swiper-wrapper">
+                                    <!-- 슬라이드01 -->
+                                    <div class="swiper-slide">
+                                        <a href="" class="link-slide">
+                                            <img src="./assets/images/main/sc-visual/citizen_01.jpg" alt="">
+                                            <p class="desc">서울시 중장년 정책포럼 2025(2nd)</p>
+                                        </a>
+                                    </div>
+                                    <!-- 슬라이드02 -->
+                                    <div class="swiper-slide">
+                                        <a href="" class="link-slide">
+                                            <img src="./assets/images/main/sc-visual/citizen_02.jpg" alt="">
+                                            <p class="desc">[모집] SVC 2025 Seoul Volunteer Connect 모집 안내</p>
+                                        </a>
+                                    </div>
+                                    <!-- 슬라이드03 -->
+                                    <div class="swiper-slide">
+                                        <a href="" class="link-slide">
+                                            <img src="./assets/images/main/sc-visual/citizen_03.png" alt="">
+                                            <p class="desc">2025 서울특별시 빅데이터캠퍼스 공모전</p>
+                                        </a>
+                                    </div>
+                                    <!-- 슬라이드04 -->
+                                    <div class="swiper-slide">
+                                        <a href="" class="link-slide">
+                                            <img src="./assets/images/main/sc-visual/citizen_04.jpg" alt="">
+                                            <p class="desc">2025 서울서베이 실시</p>
+                                        </a>
+                                    </div>
+                                    <!-- 슬라이드05 -->
+                                    <div class="swiper-slide">
+                                        <a href="" class="link-slide">
+                                            <img src="./assets/images/main/sc-visual/citizen_05.png" alt="">
+                                            <p class="desc">2025 교통문화상 수상후보자 모집</p>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="swiper-control">
+                                    <span class="fraction"></span>
+                                    <button class="prev"></button>
+                                    <button class="autoplay play"></button>
+                                    <button class="next"></button>
+                                    <button class="btn-all">전체보기</button>
+                                </div>
+
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- sc-mayor -->
+                    <section class="sc-mayor">
+                        <h2 class="blind">서울시장</h2>
+                        <div class="group-brief">
+                            <a href="" class="link-brief">
+                                <div class="thumb-area">
+                                    <img src="./assets/images/main/sc-mayor/brief_01.jpg" alt="">
+                                </div>
+                                <div class="desc-area">
+                                    <p class="desc">'더 건강한 서울' 만든다</p>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="group-mayor">
+                            <a href="" class="link-mayor">
+                                <span class="blind">서울시장 오세훈입니다.</span>
+                            </a>
+                            <a href="" class="link-civil">
+                                <img src="./assets/images/main/sc-mayor/btn-mayor.png" alt="응답소 홈페이지 시장에게 바란다 게시판으로 이동">
+                            </a>
+                            <ul class="policy-list">
+                                <li class="policy-item">
+                                    <a href="" class="link-promise">
+                                        <img src="./assets/images/main/sc-mayor/mayor_btn_01.png" alt="공약">
+                                    </a>
+                                </li>
+                                <li class="policy-item">
+                                    <a href="" class="link-proposal">
+                                        <img src="./assets/images/main/sc-mayor/mayor_btn_02.png" alt="공약">
+                                    </a>
+                                </li>
+                                <li class="policy-item">
+                                    <a href="" class="link-vote">
+                                        <img src="./assets/images/main/sc-mayor/mayor_btn_03.png" alt="공약">
+                                    </a>
+                                </li>
+                                <li class="policy-item">
+                                    <a href="" class="link-survey">
+                                        <img src="./assets/images/main/sc-mayor/mayor_btn_04.png" alt="공약">
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="group-notice">
+                            <div class="img-area">
+                                <img src="./assets/images/main/sc-mayor/notice_01.png" alt="검색창에 서울 정책 아카이브로 검색">
+                            </div>
+                            <div class="img-area">
+                                <img src="./assets/images/main/sc-mayor/notice_02.png" alt="시정소식 문자알림서비스 신청/해지">
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <section class="sc-service">
+                    <h2 class="headline">주요 서비스</h2>
+                    <ul class="service-list">
+                        <li class="service-item">
+                            <a href="" class="link-reservation">
+                                <span class="service-icon"></span>
+                                <span class="service-label">공공서비스예약</span>
+                            </a>
+                        </li>
+                        <li class="service-item">
+                            <a href="" class="link-answer">
+                                <span class="service-icon"></span>
+                                <span class="service-label">응답소(민원신고)</span>
+                            </a>
+                        </li>
+                        <li class="service-item">
+                            <a href="" class="link-job">
+                                <span class="service-icon"></span>
+                                <span class="service-label">서울일자리</span>
+                            </a>
+                        </li>
+                        <li class="service-item">
+                            <a href="" class="link-house">
+                                <span class="service-icon"></span>
+                                <span class="service-label">부동산정보</span>
+                            </a>
+                        </li>
+                        <li class="service-item">
+                            <a href="" class="link-run">
+                                <span class="service-icon"></span>
+                                <span class="service-label">서울런</span>
+                            </a>
+                        </li>
+                        <li class="service-item">
+                            <a href="" class="link-welfare">
+                                <span class="service-icon"></span>
+                                <span class="service-label">서울복지포털</span>
+                            </a>
+                        </li>
+                        <li class="service-item">
+                            <a href="" class="link-living">
+                                <span class="service-icon"></span>
+                                <span class="service-label">서울주거포털</span>
+                            </a>
+                        </li>
+                        <li class="service-item">
+                            <a href="" class="link-youth">
+                                <span class="service-icon"></span>
+                                <span class="service-label">청년몽땅정보통</span>
+                            </a>
+                        </li>
+                        <li class="service-item">
+                            <a href="" class="link-info">
+                                <span class="service-icon"></span>
+                                <span class="service-label">내 손안에 서울</span>
+                            </a>
+                        </li>
+                        <li class="service-item">
+                            <a href="" class="link-imagine">
+                                <span class="service-icon"></span>
+                                <span class="service-label">상상대로 서울</span>
+                            </a>
+                        </li>
+                        <li class="service-item">
+                            <a href="" class="link-study">
+                                <span class="service-icon"></span>
+                                <span class="service-label">평생학습포털</span>
+                            </a>
+                        </li>
+                        <li class="service-item">
+                            <a href="" class="link-council">
+                                <span class="service-icon"></span>
+                                <span class="service-label">시의회</span>
+                            </a>
+                        </li>
+                    </ul>
+                    <a href="" class="link-all">전체누리집</a>
+                </section>
+            </div>
+            <!-- 사이드배너 -->
+            <section class="sc-additional">
+                <h2 class="blind">사이드배너</h2>
+                <div class="inner">
+                    <ul class="add-list">
+                        <li class="add-item">
+                            <a href="" class="link-add">
+                                <img src="./assets/images/main/sc-additional/additional_01.jpg" alt="스토리인서울">
+                            </a>
+                        </li>
+                        <li class="add-item">
+                            <a href="" class="link-add">
+                                <img src="./assets/images/main/sc-additional/additional_02.jpg" alt="페스티벌인서울">
+                            </a>
+                        </li>
+                        <li class="add-item">
+                            <a href="" class="link-add">
+                                <img src="./assets/images/main/sc-additional/additional_03.jpg"
+                                    alt="모기매개 질병에 대한 대비책 서울시 모기 예보제">
+                            </a>
+                        </li>
+                        <li class="add-item">
+                            <a href="" class="link-add">
+                                <img src="./assets/images/main/sc-additional/additional_04.jpg"
+                                    alt="대한민국 정부 대표포털 정부24(민원)">
+                            </a>
+                        </li>
+                        <li class="add-item">
+                            <a href="" class="link-add">
+                                <img src="./assets/images/main/sc-additional/additional_05.jpg"
+                                    alt="민원발급서비스 서울시 온라인 민원">
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <div class="inner">
+                <div class="inner02">
+                    <section class="sc-board">
+                        <h2 class="headline">참여신청</h2>
+                        <ul class="board-list">
+                            <li class="board-item">
+                                <strong class="category admin">행정</strong>
+                                <a href="" class="link-board">서울 중장년 창업가를 모집합니다! <2025 중장년 넥스트로컬></2025></a>
+                            </li>
+                            <li class="board-item">
+                                <strong class="category admin">행정</strong>
+                                <a href="" class="link-board">스마트라이프위크(SLW)2025 개최 및 사전등록 안내</a>
+                            </li>
+                            <li class="board-item">
+                                <strong class="category economy">행정</strong>
+                                <a href="" class="link-board">쓸수록 커지는 경품! '서울 프리랜서 안심결제' 이벤트</a>
+                            </li>
+                            <li class="board-item">
+                                <strong class="category environment">행정</strong>
+                                <a href="" class="link-board">제로서울 릴레이 '탄탄제로챌린지' 함께 해요!</a>
+                            </li>
+                            <li class="board-item">
+                                <strong class="category admin">행정</strong>
+                                <a href="" class="link-board">2025 서울특별시 빅데이터캠퍼스 공모전 개최 안내</a>
+                            </li>
+                        </ul>
+                        <a href="" class="link-more">
+                            <span class="blind">참여 신청 더보기</span>
+                        </a>
+                    </section>
+                    <section class="sc-board">
+                        <h2 class="headline">행사 및 축제</h2>
+                        <ul class="board-list">
+                            <li class="board-item">
+                                <strong class="category culture">문화</strong>
+                                <a href="" class="link-board">2025. 9월 문화달력</a>
+                            </li>
+                            <li class="board-item">
+                                <strong class="category culture">문화</strong>
+                                <a href="" class="link-board">2025 서울 익스트림 스포츠 페스티벌 개최('25.9.13.~9.14.)</a>
+                            </li>
+                            <li class="board-item">
+                                <strong class="category culture">문화</strong>
+                                <a href="" class="link-board">2025 서울디자인국제포럼... 매력적인 도시 서울: 디자인으로 만드는 글로벌 삶의 품격</a>
+                            </li>
+                            <li class="board-item">
+                                <strong class="category welfare">복지</strong>
+                                <a href="" class="link-board">2025년 제3회 서울아이 뛰움 체조 경연대회 (접수 9.22.~9.26.)</a>
+                            </li>
+                            <li class="board-item">
+                                <strong class="category culture">행정</strong>
+                                <a href="" class="link-board">2025 서울라이트 한강 빛섬축제</a>
+                            </li>
+                        </ul>
+                        <a href="" class="link-more">
+                            <span class="blind">행사 및 축제 더보기</span>
+                        </a>
+                    </section>
+                    <section class="sc-need">
+                        <h2 class="headline">자주 찾는 서비스</h2>
+
+                        <ul class="need-list">
+                            <li class="need-item">
+                                <a href="" class="link-need">식품안전정보</a>
+                            </li>
+                            <li class="need-item">
+                                <a href="" class="link-need">스마트서울뷰</a>
+                            </li>
+                            <li class="need-item">
+                                <a href="" class="link-need">서울국제정원박람회</a>
+                            </li>
+                            <li class="need-item">
+                                <a href="" class="link-need">참여신청</a>
+                            </li>
+                            <li class="need-item">
+                                <a href="" class="link-need">공공서비스예약</a>
+                            </li>
+                            <li class="need-item">
+                                <a href="" class="link-need">평생학습포털</a>
+                            </li>
+                            <li class="need-item">
+                                <a href="" class="link-need">청년몽땅정보통</a>
+                            </li>
+                            <li class="need-item">
+                                <a href="" class="link-need">내손안에서울</a>
+                            </li>
+                            <li class="need-item">
+                                <a href="" class="link-need">서울일자리포털</a>
+                            </li>
+                            <li class="need-item">
+                                <a href="" class="link-need">서울부동산정보광장</a>
+                            </li>
+                        </ul>
+                    </section>
+                </div>
+
+                <section class="sc-info">
+                    <h2 class="headline">분야별정보</h2>
+
+                    <ul class="info-list">
+                        <li class="info-item">
+                            <a href="" class="link-info">
+                                <img src="./assets/images/main/sc-info/info_01.png" alt="">
+                                주택
+                            </a>
+                        </li>
+                        <li class="info-item">
+                            <a href="" class="link-info">
+                                <img src="./assets/images/main/sc-info/info_02.png" alt="">
+                                경제
+                            </a>
+                        </li>
+                        <li class="info-item">
+                            <a href="" class="link-info">
+                                <img src="./assets/images/main/sc-info/info_03.png" alt="">
+                                교통
+                            </a>
+                        </li>
+                        <li class="info-item">
+                            <a href="" class="link-info">
+                                <img src="./assets/images/main/sc-info/info_04.png" alt="">
+                                환경
+                            </a>
+                        </li>
+                        <li class="info-item">
+                            <a href="" class="link-info">
+                                <img src="./assets/images/main/sc-info/info_05.png" alt="">
+                                복지
+                            </a>
+                        </li>
+                        <li class="info-item">
+                            <a href="" class="link-info">
+                                <img src="./assets/images/main/sc-info/info_06.png" alt="">
+                                안전
+                            </a>
+                        </li>
+                        <li class="info-item">
+                            <a href="" class="link-info">
+                                <img src="./assets/images/main/sc-info/info_07.png" alt="">
+                                문화
+                            </a>
+                        </li>
+                        <li class="info-item">
+                            <a href="" class="link-info">
+                                <img src="./assets/images/main/sc-info/info_08.png" alt="">
+                                환경
+                            </a>
+                        </li>
+
+                    </ul>
+                </section>
+                <section class="sc-new">
+                    <h2 class="headline">새소식</h2>
+                    <ul class="new-list">
+                        <li class="new-item">
+                            <a href="" class="link-new">
+                                <div class="thumb-area">
+                                    <img src="./assets/images/main/sc-new/new_01.jpg" alt="">
+                                    <em class="category house">주택</em>
+                                </div>
+                                <div class="desc-area">
+                                    <p class="desc">공정하고 적법한 손실보상을 위한 첫걸음 `서울 보상학교` 출범</p>
+                                </div>
+                            </a>
+                        </li>
+                        <li class="new-item">
+                            <a href="" class="link-new">
+                                <div class="thumb-area">
+                                    <img src="./assets/images/main/sc-new/new_02.jpg" alt="">
+                                    <em class="category environment">환경</em>
+                                </div>
+                                <div class="desc-area">
+                                    <p class="desc">남산타워에서 흙 만지며 마음 치유하세요! 서울시, 평일 가드닝 체험 운영</p>
+                                </div>
+                            </a>
+                        </li>
+                        <li class="new-item">
+                            <a href="" class="link-new">
+                                <div class="thumb-area">
+                                    <img src="./assets/images/main/sc-new/new_03.jpg" alt="">
+                                    <em class="category welfare">복지</em>
+                                </div>
+                                <div class="desc-area">
+                                    <p class="desc">경제적 부담 덜고, 마음은 보듬고…서울시, 난임부부 맞춤지원 확대</p>
+                                </div>
+                            </a>
+                        </li>
+                        <li class="new-item">
+                            <a href="" class="link-new">
+                                <div class="thumb-area">
+                                    <img src="./assets/images/main/sc-new/new_04.jpg" alt="">
+                                    <em class="category environment">환경</em>
+                                </div>
+                                <div class="desc-area">
+                                    <p class="desc">단일 수도계량기 사용 취약계층 수도요금 실거주 세대로 나누니 감면 혜택 `쑥`</p>
+                                </div>
+                            </a>
+                        </li>
+                        <li class="new-item">
+                            <a href="" class="link-new">
+                                <div class="thumb-area">
+                                    <img src="./assets/images/main/sc-new/new_05.jpg" alt="">
+                                    <em class="category welfare">복지</em>
+                                </div>
+                                <div class="desc-area">
+                                    <p class="desc">전기사고 걱정 無…서울시, 장애인 그룹홈에 전기안전 시스템 설치</p>
+                                </div>
+                            </a>
+                        </li>
+                        <li class="new-item">
+                            <a href="" class="link-new">
+                                <div class="thumb-area">
+                                    <img src="./assets/images/main/sc-new/new_06.jpg" alt="">
+                                    <em class="category admin">행정</em>
+                                </div>
+                                <div class="desc-area">
+                                    <p class="desc">5년 뒤 얼마나 모을 수 있을까… 서울시, 청년 금융 타임머신 서비스 개시</p>
+                                </div>
+                            </a>
+                        </li>
+                        <li class="new-item">
+                            <a href="" class="link-new">
+                                <div class="thumb-area">
+                                    <img src="./assets/images/main/sc-new/new_07.jpg" alt="">
+                                    <em class="category welfare">복지</em>
+                                </div>
+                                <div class="desc-area">
+                                    <p class="desc">야간, 휴일에도 진료하는 병원을 찾고 있다면? 우리아이 안심 의료기관을 이용해 보세요</p>
+                                </div>
+                            </a>
+                        </li>
+                        <li class="new-item">
+                            <a href="" class="link-new">
+                                <img src="./assets/images/main/sc-new/new_08.jpg" alt="한강버스로 일상에 쉼표를 찍다">
+                            </a>
+                        </li>
+                    </ul>
+                    <a href="" class="link-all">전체보기</a>
+                </section>
+
+
+                <div class="inner03">
+                    <section class="sc-media">
+                        <h2 class="headline">서울영상</h2>
+                        <div class="thumb-area">
+                            <img src="./assets/images/main/sc-media/media_01.jpg" alt="서울의 밤이 빛나는 이유">
+                        </div>
+                        <a href="" class="link-more">
+                            <span class="blind">서울영상 더보기</span>
+                        </a>
+                    </section>
+                    <section class="sc-notice">
+                        <h2 class="headline">서울소식</h2>
+                        <ul class="notice-list">
+                            <li class="notice-item">
+                                <a href="" class="link-notice">
+                                    <strong class="category">고시공고</strong>
+                                </a>
+                                <a href="" class="link-desc">
+                                    <p class="desc">종합건설사업자 행정처분(과태료) 공고문(제2025-2724호)</p>
+                                </a>
+                            </li>
+                            <li class="notice-item">
+                                <a href="" class="link-notice">
+                                    <strong class="category">입찰공고</strong>
+                                </a>
+                                <a href="" class="link-desc">
+                                    <p class="desc">'AI 보안관제 플랫폼 고도화' 사업 사전규격 공개</p>
+                                </a>
+                            </li>
+                            <li class="notice-item">
+                                <a href="" class="link-notice">
+                                    <strong class="category">채용시험</strong>
+                                </a>
+                                <a href="" class="link-desc">
+                                    <p class="desc">서울시립대 학생과 대학혁신지원사업 전담인력(기간제근로자) 채용 공고</p>
+                                </a>
+                            </li>
+                            <li class="notice-item">
+                                <a href="" class="link-notice">
+                                    <strong class="category">보도자료</strong>
+                                </a>
+                                <a href="" class="link-desc">
+                                    <p class="desc">(자료제공) 서울시장 사후동정 - 12일(금) 초등학교 등하교 안전 현장 방문</p>
+                                </a>
+                            </li>
+                        </ul>
+                    </section>
+                    <section class="sc-media">
+                        <h2 class="headline">서울녹서</h2>
+                        <div class="thumb-area">
+                            <img src="./assets/images/main/sc-media/media_02.jpg" alt="자립준비청년">
+                        </div>
+                        <a href="" class="link-more">
+                            <span class="blind">서울녹서 더보기</span>
+                        </a>
+                    </section>
+                </div>
+
+                <section class="sc-sns">
+                    <div class="title-area">
+                        <h2 class="headline">서울시 SNS</h2>
+                        <p class="desc">서울시 소통창구를 한눈에!</p>
+                        <a href="" class="link-all">전체보기</a>
+                    </div>
+                    <div class="sns-area">
+                        <ul class="sns-list">
+                            <li class="sns-item">
+                                <a href="" class="link-facebook">
+                                    <span class="blind">페이스북</span>
+                                </a>
+                            </li>
+                            <li class="sns-item">
+                                <a href="" class="link-insta">
+                                    <span class="blind">인스타그램</span>
+                                </a>
+                            </li>
+                            <li class="sns-item">
+                                <a href="" class="link-youtube">
+                                    <span class="blind">유튜브</span>
+                                </a>
+                            </li>
+                            <li class="sns-item">
+                                <a href="" class="link-twitter">
+                                    <span class="blind">트위터</span>
+                                </a>
+                            </li>
+                            <li class="sns-item">
+                                <a href="" class="link-blog">
+                                    <span class="blind">네이버 블로그</span>
+                                </a>
+                            </li>
+                            <li class="sns-item">
+                                <a href="" class="link-story">
+                                    <span class="blind">카카오스토리</span>
+                                </a>
+                            </li>
+                            <li class="sns-item">
+                                <a href="" class="link-kakao">
+                                    <span class="blind">카카오톡</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- sc-slide -->
+                <section class="sc-slide">
+                    <h2 class="blind">슬라이드배너</h2>
+                    <div class="swiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <a href="" class="link-slide">
+                                    <img src="./assets/images/main/sc-slide/slide_01.png"
+                                        alt="서울국제정원박람회 SEOUL INTERNATIONAL GARDEN SHOW 이천이십오년 오월이십이일부터 십월이십일까지 보라매공원">
+                                </a>
+                            </div>
+                            <div class="swiper-slide">
+                                <a href="" class="link-slide">
+                                    <img src="./assets/images/main/sc-slide/slide_02.png"
+                                        alt="「2025년 서울특별시 교통문화상」수상후보자 추천 공고">
+                                </a>
+                            </div>
+                            <div class="swiper-slide">
+                                <a href="" class="link-slide">
+                                    <img src="./assets/images/main/sc-slide/slide_03.jpg" alt="회복과 성장의 마중물 민생회복 소비쿠폰">
+                                </a>
+                            </div>
+                            <div class="swiper-slide">
+                                <a href="" class="link-slide">
+                                    <img src="./assets/images/main/sc-slide/slide_04.jpg" alt="10.29이태원참사 피해자 인정 신청 안내">
+                                </a>
+                            </div>
+                            <div class="swiper-slide">
+                                <a href="" class="link-slide">
+                                    <img src="./assets/images/main/sc-slide/slide_05.png" alt="서울시 재난안전정보를 한눈에 서울안전누리">
+                                </a>
+                            </div>
+                            <div class="swiper-slide">
+                                <a href="" class="link-slide">
+                                    <img src="./assets/images/main/sc-slide/slide_06.png"
+                                        alt="국내체류 외국인 가사/육아 분야 활동 희망자 대모집">
+                                </a>
+                            </div>
+                            <div class="swiper-slide">
+                                <a href="" class="link-slide">
+                                    <img src="./assets/images/main/sc-slide/slide_07.jpg"
+                                        alt="대한민국 국가상징 국민 통합과 자긍심의 상징">
+                                </a>
+                            </div>
+                            <div class="swiper-slide">
+                                <a href="" class="link-slide">
+                                    <img src="./assets/images/main/sc-slide/slide_08.png"
+                                        alt="경찰청 유실물 종합관리시스템(LOST112)">
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-control">
+                        <span class="fraction"></span>
+                        <button class="prev"></button>
+                        <button class="autoplay play"></button>
+                        <button class="next"></button>
+                    </div>
+                </section>
+
+                <section class="sc-related">
+                    <h2 class="blind">관련사이트</h2>
+                    <ul class="related-list">
+                        <!-- 1번째 리스트 -->
+                        <li class="related-item">
+                            <a href="#" class="btn-more arrow" role="button">직속기관·사업소</a>
+                            <!-- 직속기관·사업소 -->
+                            <div class="sub-area">
+                                <ul class="sub-list">
+                                    <li class="sub-item"><a href="" class="link-sub">서울시립대학교</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">보건환경연구원</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">인재개발원</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">농업기술센터</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">서울종합방재센터</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">119특수구조단</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">소방서</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">소방학교</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">서울아리수본부</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">미래한강본부</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">물재생센터</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">서북병원</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">어린이병원</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">은평병원</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">서울역사박물관</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">한성백제박물관</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">서울공예박물관</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">시립미술관</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">체육시설관리사업소</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">서울도서관</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">서울역사편찬원</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">품질시험소</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">서울대공원</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">동부공원녹지사업소</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">중부공원녹지사업소</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">서부공원녹지사업소</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">북부공원녹지사업소</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">서울시립과학관</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">서울식물원</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">서울기록원</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">아동복지센터</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">공무원수련원</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">시민안전체험관</a></li>
+                                </ul>
+                            </div>
+                        </li>
+
+                        <!-- 2번째 리스트 -->
+                        <li class="related-item">
+                            <a href="#" class="btn-more arrow" role="button">공사·출연기관</a>
+                            <!-- 공사·출연기관 -->
+                            <div class="sub-area">
+                                <ul class="sub-list">
+                                    <li class="sub-item"><a href="" class="link-sub">서울교통공사</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">서울시설공단</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">서울특별시 농수산식품공사</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">서울주택도시개발공사</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">서울에너지공사</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">서울재생시설공단</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">서울의료원</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">서울연구원</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">서울경제진흥원</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">서울신용보증재단</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">세종문화회관</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">서울특별시 여성가족재단</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">서울시복지재단</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">서울문화재단</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">서울시립교향악단</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">서울디자인재단</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">서울장학재단</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">서울특별시 평생교육진흥원</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">서울관광재단</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">서울특별시 50플러스재단</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">서울AI재단</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">서울특별시 120다산콜재단</a></li>
+                                </ul>
+                            </div>
+                        </li>
+
+                        <!-- 3번째 리스트 -->
+                        <li class="related-item">
+                            <a href="#" class="btn-more arrow" role="button">자치구</a>
+                            <!-- 자치구 -->
+                            <div class="sub-area">
+                                <ul class="sub-list">
+                                    <li class="sub-item"><a href="" class="link-sub">강남구</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">강동구</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">강북구</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">강서구</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">관악구</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">광진구</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">구로구</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">금천구</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">노원구</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">도봉구</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">동대문구</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">동작구</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">마포구</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">서대문구</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">서초구</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">성동구</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">성북구</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">송파구</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">양천구</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">영등포구</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">용산구</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">은평구</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">종로구</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">중구</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">중랑구</a></li>
+                                </ul>
+                            </div>
+
+                        </li>
+
+                        <!-- 4번째 리스트 -->
+                        <li class="related-item">
+                            <a href="" class="btn-more">중앙행정기관</a>
+                        </li>
+
+                        <!-- 5번째 리스트 -->
+                        <li class="related-item">
+                            <a href="#" class="btn-more arrow" role="button">지방자치단체</a>
+                            <!-- 지방자치단체-->
+                            <div class="sub-area">
+                                <ul class="sub-list">
+                                    <li class="sub-item"><a href="" class="link-sub">서울특별시</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">부산광역시</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">대구광역시</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">인천광역시</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">광주광역시</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">대전광역시</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">울산광역시</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">세종특별자치시</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">경기도</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">강원특별자치도</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">충청북도</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">충청남도</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">전북특별자치도</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">전라남도</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">경상북도</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">경상남도</a></li>
+                                    <li class="sub-item"><a href="" class="link-sub">제주특별자치도</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+
+
+                <!-- 상단으로 가기버튼 -->
+                <button class="btn-gotop active">
+                    <img src="./assets/images/icon/btn_gotop.png" alt="사이트 상단 바로가기">
+                </button>
+            </div>
+
+        </main>
+
+        <!-- footer -->
+        <footer id="footer">
+            <h2 class="blind">서울시청 푸터</h2>
+            <div class="inner">
+                <div class="footer-top">
+                    <ul class="nav-list">
+                        <li class="nav-item">
+                            <a href="" class="link-nav">누리집 도우미</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="" class="link-nav"><strong>개인정보처리방침</strong></a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="" class="link-nav">저작권 정책</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="" class="link-nav">고정형 영상정보처리기기 운영·관리 방침</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="" class="link-nav">누리집 바로잡기</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="" class="link-nav">누리집지도</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="" class="link-nav channel">
+                                <span class="blind">서울톡 카카오톡 채널 추가</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-bottom">
+                    <div class="inquiry-area">
+                        <img src="./assets/images/footer/inquiry.png" alt="문의 전화번호 120, 정보를 못찾으셨나요? 120다산콜재단로 물어보세요!">
+                    </div>
+                    <div class="addr-area">
+                        <address>
+                            <div class="addr">
+                                서울특별시청 04524 서울특별시 중구 세종대로 110
+                                <a href="" class="link-address">[찾아오시는 길]</a>
+                            </div>
+                            <div class="tel">
+                                대표전화: 02-120 또는 02-731-2120 (365일 24시간 운영/유료
+                                <button class="btn-info" aria-label="안내 팝업 열기"></button>)
+                                <a href="" class="link-talk">
+                                    <img src="./assets/images/footer/icon_seoultalk.png" alt="서울톡">
+                                </a>
+                            </div>
+                            <small>© Seoul Metropolitan Government all rights reserved</small>
+                        </address>
+                    </div>
+                    <div class="access-area">
+                        <img src="./assets/images/footer/web-access-mark.png" alt="WA 품질인증 마크, 웹와치(WebWatch)">
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+</body>
+
+</html>
